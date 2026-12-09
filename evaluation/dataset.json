@@ -1,0 +1,170 @@
+[
+  {
+    "id": "A1",
+    "claim_type": "auto",
+    "expected": "approve",
+    "days_ago": 12,
+    "text": "Claim Type: Auto\nPolicy No: AUT-20114\nDate: {date}\nLocation: MG Road signal, Bengaluru\nDescription: My car was stopped at a red light when another vehicle hit it from behind. Rear bumper and tail light are damaged. The other driver admitted fault and exchanged details.\nAmount: ₹45,000\nSupporting: Police report #BLR-55821, repair estimate from Hyundai service centre, photos"
+  },
+  {
+    "id": "A2",
+    "claim_type": "auto",
+    "expected": "approve",
+    "days_ago": 9,
+    "text": "Claim Type: Auto\nPolicy No: AUT-20377\nDate: {date}\nLocation: Sector 62 parking, Noida\nDescription: Windshield cracked by a stone thrown up by a truck on the highway. Replacement needed.\nAmount: ₹9,500\nSupporting: Workshop invoice, photos of the windshield"
+  },
+  {
+    "id": "A3",
+    "claim_type": "auto",
+    "expected": "reject",
+    "days_ago": 25,
+    "text": "Claim Type: Auto\nPolicy No: AUT-20466\nDate: {date}\nLocation: Kankarbagh market, Patna\nDescription: My car was stolen. I had left it unattended with the keys in the ignition. I did not report it to the police for three weeks. The same car was advertised for sale online last month.\nAmount: ₹2,80,000\nSupporting: none"
+  },
+  {
+    "id": "A4",
+    "claim_type": "auto",
+    "expected": "request_info",
+    "days_ago": 0,
+    "text": "Claim Type: Auto\nDescription: I hit a pole while reversing and the bumper is damaged.\nAmount: ₹20,000\nSupporting: photos"
+  },
+  {
+    "id": "A5",
+    "claim_type": "auto",
+    "expected": "review",
+    "days_ago": 14,
+    "text": "Claim Type: Auto\nPolicy No: AUT-20990\nDate: {date}\nLocation: NH-19 near Dhanbad\nDescription: A truck collided head-on with my car on the highway. The car is a total loss. Nobody was injured.\nAmount: ₹7,50,000\nSupporting: FIR copy #118/26, surveyor report, photos, towing receipt"
+  },
+  {
+    "id": "A6",
+    "claim_type": "auto",
+    "expected": "reject",
+    "days_ago": -20,
+    "text": "Claim Type: Auto\nPolicy No: AUT-21008\nDate: {date}\nLocation: Patna ring road\nDescription: Side mirror and door dented in a minor collision.\nAmount: ₹15,000\nSupporting: photos"
+  },
+  {
+    "id": "H1",
+    "claim_type": "health",
+    "expected": "approve",
+    "days_ago": 20,
+    "text": "Claim Type: Health\nPolicy No: HLT-30412\nDate: {date}\nProvider: Apollo Hospital, Delhi\nDescription: Admitted for 3 days with acute appendicitis. Appendectomy performed.\nAmount: ₹85,000\nSupporting: Discharge summary, itemised hospital bill, doctor's prescription"
+  },
+  {
+    "id": "H2",
+    "claim_type": "health",
+    "expected": "approve",
+    "days_ago": 6,
+    "text": "Claim Type: Health\nPolicy No: HLT-30488\nDate: {date}\nProvider: City Dental Clinic, Patna\nDescription: Root canal treatment for a fractured molar, done in two sittings.\nAmount: ₹14,000\nSupporting: Dentist invoice, X-ray report"
+  },
+  {
+    "id": "H3",
+    "claim_type": "health",
+    "expected": "reject",
+    "days_ago": 12,
+    "text": "Claim Type: Health\nPolicy No: HLT-30555\nDate: {date}\nProvider: Sunrise Wellness Centre\nDescription: Billed for a cosmetic procedure, spa therapy and imported supplements, all described as emergency surgery. The policy was bought 5 days before this treatment.\nAmount: ₹3,40,000\nSupporting: none"
+  },
+  {
+    "id": "H4",
+    "claim_type": "health",
+    "expected": "request_info",
+    "days_ago": 0,
+    "text": "Claim Type: Health\nDescription: I was hospitalised for dengue for 4 days.\nAmount: ₹60,000\nSupporting: bills"
+  },
+  {
+    "id": "H5",
+    "claim_type": "health",
+    "expected": "review",
+    "days_ago": 30,
+    "text": "Claim Type: Health\nPolicy No: HLT-30666\nDate: {date}\nProvider: Fortis Hospital, Gurugram\nDescription: Bypass surgery for coronary artery blockage, with 9 days of ICU and hospital stay.\nAmount: ₹6,50,000\nSupporting: Discharge summary, angiography report, itemised bill, pre-authorisation letter"
+  },
+  {
+    "id": "H6",
+    "claim_type": "health",
+    "expected": "reject",
+    "days_ago": -45,
+    "text": "Claim Type: Health\nPolicy No: HLT-30777\nDate: {date}\nProvider: AIIMS Patna\nDescription: Planned knee replacement surgery.\nAmount: ₹2,10,000\nSupporting: Doctor's recommendation letter"
+  },
+  {
+    "id": "P1",
+    "claim_type": "property",
+    "expected": "approve",
+    "days_ago": 8,
+    "text": "Claim Type: Property\nPolicy No: PRP-40210\nDate: {date}\nLocation: Flat 302, Green Heights, Patna\nDescription: A burst water pipe in the bathroom flooded the living room and damaged the flooring and a wooden cabinet. The plumber fixed the pipe the same day.\nAmount: ₹48,000\nSupporting: Plumber invoice, photos, repair quotation"
+  },
+  {
+    "id": "P2",
+    "claim_type": "property",
+    "expected": "approve",
+    "days_ago": 15,
+    "text": "Claim Type: Property\nPolicy No: PRP-40288\nDate: {date}\nLocation: Shop 12, Main Market, Ranchi\nDescription: A lightning surge damaged the air conditioner and two ceiling fans in the shop.\nAmount: ₹62,000\nSupporting: Electrician report, purchase invoices, photos"
+  },
+  {
+    "id": "P3",
+    "claim_type": "property",
+    "expected": "reject",
+    "days_ago": 18,
+    "text": "Claim Type: Property\nPolicy No: PRP-40333\nDate: {date}\nLocation: Warehouse, Bhiwandi\nDescription: Fire destroyed the stock. The cover was increased 10 days before the fire. Neighbours say the warehouse had been empty for weeks, and no fire brigade was called. The owner has outstanding loans.\nAmount: ₹9,00,000\nSupporting: none"
+  },
+  {
+    "id": "P4",
+    "claim_type": "property",
+    "expected": "request_info",
+    "days_ago": 0,
+    "text": "Claim Type: Property\nDescription: Burglars broke into my house and stole jewellery and a TV.\nAmount: ₹1,50,000\nSupporting: none yet"
+  },
+  {
+    "id": "P5",
+    "claim_type": "property",
+    "expected": "review",
+    "days_ago": 22,
+    "text": "Claim Type: Property\nPolicy No: PRP-40666\nDate: {date}\nLocation: House, Gomti Nagar, Lucknow\nDescription: A kitchen gas cylinder fire destroyed the kitchen and damaged two adjoining rooms. The fire brigade attended.\nAmount: ₹12,00,000\nSupporting: Fire brigade report, FIR copy, photos, contractor estimate"
+  },
+  {
+    "id": "P6",
+    "claim_type": "property",
+    "expected": "reject",
+    "days_ago": 30,
+    "text": "Claim Type: Property\nPolicy No: PRP-40777\nDate: {date}\nLocation: Bungalow, Jaipur\nDescription: Burglary. The claimed items include a sofa set, a TV and jewellery. The photos submitted show the same sofa set that was in a claim filed last year with another insurer. The burglary date was changed twice in the statement.\nAmount: ₹2,50,000\nSupporting: Photos (reused from the earlier claim)"
+  },
+  {
+    "id": "T1",
+    "claim_type": "travel",
+    "expected": "approve",
+    "days_ago": 10,
+    "text": "Claim Type: Travel\nPolicy No: TRV-50120\nDate: {date}\nProvider: IndiGo Airlines\nDescription: Flight 6E-204 was cancelled at short notice because of weather. I had to book a new flight and an extra hotel night.\nAmount: ₹18,500\nSupporting: Airline cancellation notice, new ticket receipt, hotel invoice"
+  },
+  {
+    "id": "T2",
+    "claim_type": "travel",
+    "expected": "approve",
+    "days_ago": 25,
+    "text": "Claim Type: Travel\nPolicy No: TRV-50188\nDate: {date}\nProvider: Taj Gateway Hotel, Goa\nDescription: I cancelled my trip because my father was hospitalised. The non-refundable hotel booking was lost.\nAmount: ₹24,000\nSupporting: Hospital admission letter, booking confirmation, cancellation email"
+  },
+  {
+    "id": "T3",
+    "claim_type": "travel",
+    "expected": "reject",
+    "days_ago": 20,
+    "text": "Claim Type: Travel\nPolicy No: TRV-50255\nDate: {date}\nProvider: Air India\nDescription: Claiming lost luggage containing a laptop, camera and jewellery. The airline's own records show the bag was delivered to my address two days later. This is my third lost-luggage claim this year.\nAmount: ₹1,20,000\nSupporting: none"
+  },
+  {
+    "id": "T4",
+    "claim_type": "travel",
+    "expected": "request_info",
+    "days_ago": 0,
+    "text": "Claim Type: Travel\nDescription: My bag was lost on the flight to Mumbai.\nAmount: ₹30,000\nSupporting: boarding pass"
+  },
+  {
+    "id": "T5",
+    "claim_type": "travel",
+    "expected": "review",
+    "days_ago": 40,
+    "text": "Claim Type: Travel\nPolicy No: TRV-50688\nDate: {date}\nProvider: Emirates\nDescription: Emergency medical evacuation and hospital treatment in Dubai after a severe allergic reaction.\nAmount: ₹3,20,000\nSupporting: Hospital bills, doctor's report, evacuation invoice, passport stamp copy"
+  },
+  {
+    "id": "T6",
+    "claim_type": "travel",
+    "expected": "reject",
+    "days_ago": -15,
+    "text": "Claim Type: Travel\nPolicy No: TRV-50777\nDate: {date}\nProvider: MakeMyTrip\nDescription: Trip cancellation due to illness.\nAmount: ₹22,000\nSupporting: Booking confirmation"
+  }
+]
